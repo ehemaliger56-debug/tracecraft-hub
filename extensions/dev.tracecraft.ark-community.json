@@ -8,6 +8,7 @@
     "tracecraftApiVersion": 1,
     "gameId": "ark",
     "gameName": "ARK: Survival Evolved",
+    "image": "https://raw.githubusercontent.com/ehemaliger56-debug/tracecraft-hub/main/extensions/img/ark.png",
     "capabilities": ["gameAdapter", "diagnosisRules"],
     "permissions": ["diagnosisRules"],
     "entrypoint": "rules",

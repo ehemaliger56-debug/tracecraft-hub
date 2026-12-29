@@ -10,8 +10,9 @@
       "gameId": "ark",
       "gameName": "ARK: Survival Evolved",
       "description": "Community Game Adapter für ARK: ARK-Server, Log-Import und regelbasierte Diagnose.",
+      "image": "https://raw.githubusercontent.com/ehemaliger56-debug/tracecraft-hub/main/extensions/img/ark.png",
       "packUrl": "https://raw.githubusercontent.com/ehemaliger56-debug/tracecraft-hub/main/extensions/dev.tracecraft.ark-community.json",
-      "sha256": "5c90797a1459239a6519a61c63ed1f36ca3e97ab92b147e950eb29c96c7ebfb3",
+      "sha256": "dcdf2a3ff351b5441be2f7320072de71fb72bf2bca1253c5ae1858eb4c20a94d",
       "official": false
     }
   ]
