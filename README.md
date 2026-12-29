@@ -31,6 +31,23 @@ eintragen – einfache Repository-Adresse genügt, z. B. `github.com/Nutzer/Mein
 4. Eintrag in `registry.json` ergänzen (packUrl = Raw-URL **dieses** Repositories).
 5. Pull Request stellen – nach Prüfung ist die Extension für alle Nutzer sichtbar.
 
+## Wie finden Nutzer die Extensions anderer?
+
+Es gibt zwei Wege:
+
+1. **Zentraler Hub (Standard):** Entwickler reichen ihre Extension per Pull Request in die
+   `registry.json` dieses Repos ein. Nach dem Merge erscheint sie **bei allen Nutzern** automatisch
+   unter „Extensions → Hub durchsuchen" – genau wie bei CKAN.
+2. **Eigene Hubs + Hub-Verzeichnis:** Wer einen eigenen Hub betreibt, kann sich im `hubs`-Feld der
+   `registry.json` eintragen lassen:
+   ```json
+   "hubs": [
+     { "name": "Community-Hub Name", "url": "https://github.com/Nutzer/MeinHub", "description": "Kurzbeschreibung" }
+   ]
+   ```
+   Nutzer sehen diese Hubs dann direkt in der App als Buttons („Weitere Community-Hubs entdecken")
+   und können mit einem Klick dorthin wechseln, ohne eine Adresse zu kennen.
+
 ## Regeln
 
 - `official: true` nur für vom TraceCraft-Team geprüfte Einträge (Community: `false`).
