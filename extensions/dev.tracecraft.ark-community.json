@@ -9,6 +9,12 @@
     "gameId": "ark",
     "gameName": "ARK: Survival Evolved",
     "image": "https://raw.githubusercontent.com/ehemaliger56-debug/tracecraft-hub/main/extensions/img/ark.png",
+    "longDescription": "Was macht dieser Adapter?\n\nMit diesem Community-Adapter kannst du ARK: Survival Evolved Server in TraceCraft anlegen und ihre Logs regelbasiert analysieren lassen. Enthalten sind Diagnose-Regeln für:\n\n• Server-Abstürze (Fatal Error / Assertion failed)\n• Mod-Abweichungen zwischen Client und Server (ModStackMismatch)\n• Verbindungs-Timeouts\n\nWas NICHT unterstützt wird (wir täuschen nichts vor):\n• Direkter Server-Status-Ping (ARK nutzt Steam-Query; geplant für eine spätere Version)\n• Automatischer Log-Download (Log-Import per Datei funktioniert sofort)\n\nHinweis: Dies ist ein offizielles Beispiel des TraceCraft-Projekts, zeigt aber das offene Community-Format. Jeder Entwickler kann eigene Adapter nach docs/EXTENSIONS.md bauen.",
+    "links": [
+      { "label": "TraceCraft Hub", "url": "https://github.com/ehemaliger56-debug/tracecraft-hub" },
+      { "label": "SDK-Dokumentation", "url": "https://github.com/ehemaliger56-debug/tracecraft-hub/blob/main/README.md" },
+      { "label": "Beispiel: Discord-Community", "url": "https://discord.gg/tracecraft-beispiel" }
+    ],
     "capabilities": ["gameAdapter", "diagnosisRules"],
     "permissions": ["diagnosisRules"],
     "entrypoint": "rules",
