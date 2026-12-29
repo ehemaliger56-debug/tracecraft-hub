@@ -1,0 +1,54 @@
+{
+  "manifest": {
+    "extensionId": "dev.tracecraft.ark-community",
+    "name": "ARK: Survival Evolved (Community)",
+    "description": "Community Game Adapter für ARK: ermöglicht ARK-Server, Log-Import und regelbasierte Diagnose. Kein offizieleller TraceCraft-Adapter – vom Entwickler geprüfte Regeln, absichtlich konservativ.",
+    "developer": "TraceCraft Community (Beispiel)",
+    "version": "0.1.0",
+    "tracecraftApiVersion": 1,
+    "gameId": "ark",
+    "gameName": "ARK: Survival Evolved",
+    "capabilities": ["gameAdapter", "diagnosisRules"],
+    "permissions": ["diagnosisRules"],
+    "entrypoint": "rules",
+    "softwareOptions": ["Offiziell", "ASA (ARK: Survival Ascended)"]
+  },
+  "rules": [
+    {
+      "id": "ark-fatal-crash",
+      "title": "ARK-Server-Absturz (Fatal Error)",
+      "category": "Stabilität",
+      "severity": "critical",
+      "confidence": "probable",
+      "pattern": "Fatal error|FatalError|Assertion failed",
+      "flags": "i",
+      "explanation": "Der Server-Log enthält einen fatalen Fehler. Dass ein Absturz vorliegt, ist belegt; die Ursache ergibt sich erst aus den Zeilen davor.",
+      "causes": ["Unbekannt – Ursache steht üblicherweise in den Zeilen vor dem Fatal Error (Mod-Konflikt, Speicher, Rendering)"],
+      "steps": ["Zeilen unmittelbar vor dem Beleg durchsehen", "Zuletzt installierte Mods testweise entfernen", "Server-Speicher (RAM) und Speicherplatz prüfen"]
+    },
+    {
+      "id": "ark-mod-mismatch",
+      "title": "Mod-Abweichung (ModStackMismatch)",
+      "category": "Mods",
+      "severity": "high",
+      "confidence": "confirmed",
+      "pattern": "ModStackMismatch|Mod ID mismatch",
+      "flags": "i",
+      "explanation": "Client und Server verwenden unterschiedliche Mod-Stacks – ARK meldet das explizit im Log.",
+      "causes": ["Mod-IDs/Versionen zwischen Server und Client unterscheiden sich", "Mod-Reihenfolge (Mod-ID-Reihenfolge) weicht ab"],
+      "steps": ["Mod-Liste des Servers mit dem Client vergleichen", "Mod-Reihenfolge und IDs laut Servereinstellungen angleichen"]
+    },
+    {
+      "id": "ark-connection-timeout",
+      "title": "Verbindungs-Timeout",
+      "category": "Netzwerk",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "pattern": "Connection timed out|Timeout while handshaking",
+      "flags": "i",
+      "explanation": "Eine Verbindung zum Server wurde wegen Zeitüberschreitung abgebrochen.",
+      "causes": ["Server ausgelastet oder nicht erreichbar", "Netzwerk-/Routing-Problem"],
+      "steps": ["Serverlast zum Zeitpunkt prüfen", "Ports/Firewall (Standard 7777/27015) kontrollieren"]
+    }
+  ]
+}
