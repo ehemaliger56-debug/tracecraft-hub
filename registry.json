@@ -1,23 +1,23 @@
-{
+﻿{
   "registryVersion": 1,
   "updated": "2026-12-29T12:00:00.000Z",
   "extensions": [
     {
       "extensionId": "dev.tracecraft.ark-community",
       "name": "ARK: Survival Evolved (Community)",
-      "developer": "TraceCraft Community (Beispiel)",
+      "developer": "Craftalyzer Community (Beispiel)",
       "version": "0.1.0",
       "gameId": "ark",
       "gameName": "ARK: Survival Evolved",
-      "description": "Community Game Adapter für ARK: ARK-Server, Log-Import und regelbasierte Diagnose.",
-      "longDescription": "ARK-Server in TraceCraft anlegen und Logs regelbasiert analysieren: Abstürze, Mod-Abweichungen, Timeouts. Kein Status-Ping (Steam-Query folgt später). Beispiel-Extension im offenen Community-Format.",
+      "description": "Community Game Adapter fÃ¼r ARK: ARK-Server, Log-Import und regelbasierte Diagnose.",
+      "longDescription": "ARK-Server in Craftalyzer anlegen und Logs regelbasiert analysieren: AbstÃ¼rze, Mod-Abweichungen, Timeouts. Kein Status-Ping (Steam-Query folgt spÃ¤ter). Beispiel-Extension im offenen Community-Format.",
       "links": [
-        { "label": "TraceCraft Hub", "url": "https://github.com/ehemaliger56-debug/tracecraft-hub" },
-        { "label": "SDK-Dokumentation", "url": "https://github.com/ehemaliger56-debug/tracecraft-hub/blob/main/README.md" }
+        { "label": "Craftalyzer Hub", "url": "https://github.com/ehemaliger56-debug/craftalyzer-hub" },
+        { "label": "SDK-Dokumentation", "url": "https://github.com/ehemaliger56-debug/craftalyzer-hub/blob/main/README.md" }
       ],
-      "image": "https://raw.githubusercontent.com/ehemaliger56-debug/tracecraft-hub/main/extensions/img/ark.png",
-      "packUrl": "https://raw.githubusercontent.com/ehemaliger56-debug/tracecraft-hub/main/extensions/dev.tracecraft.ark-community.json",
-      "sha256": "806824a8993d5e84024d25b36224ddee1f611a0eedafb4e345be1f2649f835e1",
+      "image": "https://raw.githubusercontent.com/ehemaliger56-debug/craftalyzer-hub/main/extensions/img/ark.png",
+      "packUrl": "https://raw.githubusercontent.com/ehemaliger56-debug/craftalyzer-hub/main/extensions/dev.tracecraft.ark-community.json",
+      "sha256": "f8addca175db6df279c1a6144a86ebc2045287716239c763453e5c478641aa33",
       "official": false
     }
   ]

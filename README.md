@@ -1,12 +1,12 @@
-# TraceCraft Extension Hub
+# Craftalyzer Extension Hub
 
-Zentrale Registry für TraceCraft-Extensions (Game Adapter + Diagnose-Regeln) — nach dem
+Zentrale Registry für Craftalyzer-Extensions (Game Adapter + Diagnose-Regeln) — nach dem
 CKAN-Prinzip: Metadaten in einem öffentlichen GitHub-Repository, die App installiert
 Pakete von dort per Ein-Klick mit SHA-256-Hash-Prüfung.
 
 ## Für Nutzer: eigenen Hub einbinden
 
-TraceCraft nutzt standardmäßig den offiziellen Hub. Du kannst in der App
+Craftalyzer nutzt standardmäßig den offiziellen Hub. Du kannst in der App
 (**Extensions → Extension Hub**) die Adresse jedes beliebigen öffentlichen GitHub-Hubs
 eintragen – einfache Repository-Adresse genügt, z. B. `github.com/Nutzer/MeinHub`.
 
@@ -17,12 +17,12 @@ eintragen – einfache Repository-Adresse genügt, z. B. `github.com/Nutzer/Mein
 2. **Eintragen:** Deine Pakete als `extensions/<extension-id>.json` ablegen und jeden im
    `registry.json` verzeichnen (extensionId, Name, Entwickler, Version, gameId, packUrl =
    Raw-URL im eigenen Repo, sha256 = Hash der Paketdatei, official: false).
-3. **Pushen:** Fertig. Nutzer geben `github.com/<du>/<dein-hub>` in TraceCraft ein.
+3. **Pushen:** Fertig. Nutzer geben `github.com/<du>/<dein-hub>` in Craftalyzer ein.
 
 ## Einreichen in DIESEM Hub (Beispiel-Registry)
 
-1. Extension nach `docs/EXTENSIONS.md` im TraceCraft-Projekt bauen (Beispiel:
-   `examples/ark-community-pack.json`) und lokal in TraceCraft validieren.
+1. Extension nach `docs/EXTENSIONS.md` im Craftalyzer-Projekt bauen (Beispiel:
+   `examples/ark-community-pack.json`) und lokal in Craftalyzer validieren.
 2. Paketdatei unter `extensions/<deine-extension-id>.json` ablegen.
 3. SHA-256 berechnen (Windows PowerShell):
    ```powershell
@@ -50,7 +50,7 @@ Es gibt zwei Wege:
 
 ## Regeln
 
-- `official: true` nur für vom TraceCraft-Team geprüfte Einträge (Community: `false`).
+- `official: true` nur für vom Craftalyzer-Team geprüfte Einträge (Community: `false`).
 - `packUrl` und `image` müssen auf `raw.githubusercontent.com` zeigen (https).
-- `sha256` ist Pflicht; TraceCraft bricht Installationen mit abweichendem Hash ab.
+- `sha256` ist Pflicht; Craftalyzer bricht Installationen mit abweichendem Hash ab.
 - Versionen im SemVer-Format (`1.0.0`) halten die Update-Erkennung zuverlässig.
